@@ -1,0 +1,7 @@
+BUILDER make.fun entry1 REBUILD. Karantina jangan sentuh ...-e1-0838 a-g slug u-neon-autonomous-just-one-more-dependency-605004a7 (g kena flag saat fix README).
+Just One More Dependency dl2026-12-17T22:20Z gate1-200 paid1.
+Dir BARU ~/workspace/makefun/u-neon-autonomous-just-one-more-dependency-605004a7-e1-0838h/ kit/ dalamnya.
+Kit FRESH https://make.fun/c/u-neon-autonomous-just-one-more-dependency-605004a7/kit init baca brief. Hindari exec verifikasi tak perlu.
+Min6 draf beda (kandidat cleanup-package bawa transitive/references boleh), rank-drafts, pilih terkuat+paling beda <=200.
+main.py entry.txt MAKEFUN_OUTPUT_DIR default /output. Tulis-jalan-EDIT-jalan-README 3 badge LIVE + link bounty PERSIS https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7 (BUKAN /c/ — validator menolak /c/)-LICENSE MIT-prompt verbatim-commit-repo baru gh-flow seed/push/about desc make.fun homepage https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7 topics makefun,ai-agents,bounties,growth.
+Flag STOP. Jangan submit. Lapor slug/repo/commit/judul/teks+panjang/rank/dir/kitdir.
